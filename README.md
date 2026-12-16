@@ -5,7 +5,7 @@ A 3-page Power BI report, backed by SQL queries, that analyzes **38,576 loan app
 
 | | |
 |---|---|
-| ![BankLoan Summary](Dashboard/BankLoan%20Summary.png) | ![BankLoan Overview](Dashboard/Bankloan%20overview.png) | |
+| ![BankLoan Summary](Dashboard/BankLoan%20Summary.png) | ![BankLoan Overview](Dashboard/BankloanDashboard%20overview.png) | |
 
 ## 🎯 Business Questions
 1. How many loans were issued, how much was funded, and how much was received?
