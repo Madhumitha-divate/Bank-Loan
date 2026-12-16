@@ -44,9 +44,10 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ## 📸 Screenshots
 | | |
 |---|---|
-| ![Summary](Dashboards Images/BankLoan%20Summary.png) | ![Details](Dashboards Images/dashboard-Details.png) | ![Bank Loan Overview](Dashboards Images/BankLoan%20Dashboard-Overview.png) | | ![KPIs](Dashboards Images/bankloan-Kpi.png) | |
+| ![Summary](Dashboards%20Images/BankLoan%20Summary.png) | ![Details](Dashboards%20Images/dashboard%20details%20.png) |
+| ![KPIs](Dashboards%20Images/bankloan-Kpi%20.png) | |
 
-[View all screenshots](Dashboard)
+[View all screenshots](Dashboards%20Images)
 
 ## 🧮 SQL
 All queries are in [`bank_loan_kpi_queries.sql`](bank_loan_kpi_queries.sql). They use aggregations, `CASE` statements and date functions (`MONTH`, `YEAR`) to build the MTD / PMTD KPIs, the good vs bad loan metrics and every chart on the Overview page.
