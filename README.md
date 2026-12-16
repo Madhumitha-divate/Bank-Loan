@@ -2,7 +2,7 @@
 
 A 3-page Power BI report, backed by SQL queries, that analyzes **38,576 loan applications** from 2021 to understand lending performance and risk. It answers: **How much did the bank lend, how much came back, and which loans are riskiest?**
 
-![Bank Loan Overview](Dashboard/BankLoan Summary.png)
+![Bank Loan Overview](Dashboard/BankLoanSummary.png)
 
 ## 🎯 Business Questions
 1. How many loans were issued, how much was funded, and how much was received?
@@ -46,8 +46,8 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ## 📸 Screenshots
 | | |
 |---|---|
-| ![Summary](Dashboard/dashboard-summary.png) | ![Details](Dashboard/dashboard-details.png) |
-| ![KPIs](Dashboard/bankloan-kpi.png) | |
+| ![Summary](Dashboard/BankLoanSummary.png) | ![Details](Dashboard/BankLoanDashboard-details.png) |
+| ![KPIs](Dashboard/bankloanDashboard-overview.png) | |
 
 [View all screenshots](Dashboard)
 
