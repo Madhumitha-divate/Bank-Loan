@@ -44,7 +44,7 @@ Power BI (DAX, Power Query) · SQL (MySQL) · Excel
 ## 📸 Screenshots
 | | |
 |---|---|
-| ![Summary](Dashboard Images/BankLoan%20Summary.png) | ![Details](Dashboard Images/BankLoanDashboard-Details.png) | ![Bank Loan Overview](Dashboard Images/BankLoan%20Dashboard-Overview.png) | | ![KPIs](Dashboard Images/bankloan-kpi.png) | |
+| ![Summary](Dashboards Images/BankLoan%20Summary.png) | ![Details](Dashboards Images/dashboard-Details.png) | ![Bank Loan Overview](Dashboards Images/BankLoan%20Dashboard-Overview.png) | | ![KPIs](Dashboards Images/bankloan-Kpi.png) | |
 
 [View all screenshots](Dashboard)
 
